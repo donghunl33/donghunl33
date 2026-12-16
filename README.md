@@ -22,7 +22,7 @@
 ---
 
 ## 📂 Projects
-- 📁 **Catch Me If You Can** – Real-time 3D trajectory estimation and constraint-aware MPC pipeline for a **Kinova robotic arm** enabling sub-second object interception
+- 📁 **Catch Me If You Can** – Real-time 3D trajectory estimation and constraint-aware MPC pipeline for a **Kinova robotic arm** (https://sites.google.com/berkeley.edu/catchmeifyoucan/home)
 - 📁 [project_COVA](https://github.com/donghunl33/project_COVA) – Arduino project  
 - 📁 [project_COVA2](https://github.com/donghunl33/project_COVA2) – Self-driving system with vision  
 - 📁 [project_ARCS](https://github.com/donghunl33/project_ARCS) – AI Robot service for airport
